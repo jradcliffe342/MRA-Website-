@@ -1,0 +1,796 @@
+{
+ "forms": [
+  {
+   "id": "drop",
+   "title": "Drop a class",
+   "note": "Tell us which races you are dropping and why.",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdQWaF0svYLO_rGEd30r3pSL1Wd5bO8I9JUo9wLAvgA_JtAeQ/viewform",
+   "stage": "during",
+   "show": "embed",
+   "on": 1
+  },
+  {
+   "id": "protest",
+   "title": "File a protest",
+   "note": "Have your rulebook section ready. If the rulebook sets a fee for your protest, it must be paid.",
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSd3cV8ecrKQymbv5Hof2mT0YAtwhLowhOiOUqgWp9VwEvDJ7A/viewform",
+   "stage": "during",
+   "show": "embed",
+   "on": 1
+  },
+  {
+   "id": "register",
+   "title": "Register to race",
+   "note": "Pre-registration ends 11:59 pm the Monday before. A $40 late fee applies after that.",
+   "url": "https://mra.motorsportreg.com/",
+   "stage": "before",
+   "show": "link",
+   "on": 1
+  },
+  {
+   "id": "license",
+   "title": "Buy a license or membership",
+   "note": "Competition and associate memberships, with the checklist.",
+   "url": "/membership/license-membership-info/#membershipchecklist",
+   "stage": "before",
+   "show": "link",
+   "on": 1
+  },
+  {
+   "id": "ama",
+   "title": "Join or renew AMA",
+   "note": "Every MRA racer needs a valid AMA membership.",
+   "url": "https://fs4.formsite.com/AMARacing/4jkjxulc77/fill?id84=MOROAS",
+   "stage": "before",
+   "show": "link",
+   "on": 1
+  },
+  {
+   "id": "bison",
+   "title": "Bison contingency",
+   "note": "2026 program form.",
+   "url": "https://forms.monday.com/forms/2ab08a21e3b8e6277b6c90b88855dd05?r=use1",
+   "stage": "after",
+   "show": "link",
+   "on": 1
+  },
+  {
+   "id": "contingency",
+   "title": "All contingency programs",
+   "note": "Honda, Kawasaki, Yamaha and more.",
+   "url": "/racers/contingency/",
+   "stage": "after",
+   "show": "link",
+   "on": 1
+  }
+ ],
+ "links": [
+  {
+   "title": "Grids",
+   "note": "For the current race day",
+   "url": "https://drive.google.com/drive/folders/1ycxzT9657Hps14HoQmXh5pSakFRm4CJm"
+  },
+  {
+   "title": "Results",
+   "note": "From the current race day",
+   "url": "https://drive.google.com/drive/folders/1yqIWJykMJOQ4J-sooV-4lRuGDUtgWvOK"
+  },
+  {
+   "title": "Race day schedule",
+   "note": "Order of the day",
+   "url": "https://drive.google.com/drive/folders/1ykEmD_WLvXw059wmhbuB93Z1aQJxLLF_"
+  },
+  {
+   "title": "Pre‑tech checklist",
+   "note": "Before you roll to tech",
+   "url": "https://drive.google.com/drive/folders/1LCHBcmtdE_pxAWpBIUVX2Uwd61R8agiC"
+  },
+  {
+   "title": "Track map",
+   "note": "Course and paddock",
+   "url": "https://drive.google.com/drive/folders/1JhCsEU7tSfito-A_bD6wVpYQ0cByzHPO"
+  },
+  {
+   "title": "MRA Live",
+   "note": "Listen to the announcer",
+   "url": "/mra-live/"
+  },
+  {
+   "title": "Current call",
+   "note": "What is on track now",
+   "url": "/current-call/"
+  },
+  {
+   "title": "Rulebook",
+   "note": "Rules and classes",
+   "url": "/racers/classes-rules/"
+  }
+ ],
+ "rounds": [
+  {
+   "date": "2027-04-11",
+   "label": "NRS",
+   "title": "New Racers’ School",
+   "track": "Pueblo Motorsports Park",
+   "details": "Online classroom Friday, April 2 at 7:00 pm.",
+   "register": "",
+   "rv": "",
+   "status": "on"
+  },
+  {
+   "date": "2027-05-09",
+   "label": "1",
+   "title": "Round 1",
+   "track": "High Plains Raceway",
+   "details": "Saturday open lapping. Saturday 2-hour Ultra LW endurance.",
+   "register": "",
+   "rv": "https://www.motorsportreg.com/events/rv-carports-for-legion-mra-may-7-8-9-high-plains-raceway-carport-reservations-119161",
+   "status": "on"
+  },
+  {
+   "date": "2027-06-06",
+   "label": "2",
+   "title": "Round 2",
+   "track": "Pueblo Motorsports Park",
+   "details": "Saturday open lapping.",
+   "register": "",
+   "rv": "",
+   "status": "on"
+  },
+  {
+   "date": "2027-07-11",
+   "label": "3",
+   "title": "Round 3",
+   "track": "Pueblo Motorsports Park",
+   "details": "Saturday open lapping. Saturday 2-hour Ultra LW endurance.",
+   "register": "",
+   "rv": "",
+   "status": "on"
+  },
+  {
+   "date": "2027-08-08",
+   "label": "4",
+   "title": "Round 4",
+   "track": "High Plains Raceway",
+   "details": "Saturday open lapping.",
+   "register": "",
+   "rv": "https://www.motorsportreg.com/events/rv-carports-for-legion-mra-aug-7-8-high-plains-raceway-carport-reservations-851549",
+   "status": "on"
+  },
+  {
+   "date": "2027-09-05",
+   "label": "5",
+   "title": "Round 5",
+   "track": "High Plains Raceway",
+   "details": "Saturday open lapping. Saturday 2-hour Ultra LW endurance.",
+   "register": "",
+   "rv": "https://www.motorsportreg.com/events/rv-carports-for-legion-mra-sep-3-4-5-high-plains-raceway-carport-reservations-006683",
+   "status": "on"
+  },
+  {
+   "date": "2026-04-11",
+   "label": "NRS",
+   "title": "New Racers’ School",
+   "track": "High Plains Raceway",
+   "details": "Online classroom Friday, April 3 at 7:00 pm.",
+   "register": "https://mra.motorsportreg.com/events/2026-mra-race-school-april-11th-high-plains-raceway-motorcycle-roadracing-951788",
+   "rv": "https://hpr-rvcarport.motorsportreg.com/events/rv-carports-for-mra-school-april-11-high-plains-raceway-carport-reservations-462244",
+   "status": "on"
+  },
+  {
+   "date": "2026-05-10",
+   "label": "1",
+   "title": "Round 1",
+   "track": "High Plains Raceway",
+   "details": "Full Course. Saturday open lapping.",
+   "register": "https://mra.motorsportreg.com/events/2026-mra-round-1-hpr-full-course-sunday-may-10-high-plains-raceway-756563",
+   "rv": "https://hpr-rvcarport.motorsportreg.com/events/rv-carports-for-legion-mra-may-9-10-high-plains-raceway-carport-reservations-058066",
+   "status": "on"
+  },
+  {
+   "date": "2026-06-07",
+   "label": "2",
+   "title": "Round 2",
+   "track": "Pueblo Motorsports Park",
+   "details": "Saturday open lapping.",
+   "register": "",
+   "rv": "",
+   "status": "on"
+  },
+  {
+   "date": "2026-07-12",
+   "label": "3",
+   "title": "Round 3",
+   "track": "Pueblo Motorsports Park",
+   "details": "Saturday open lapping.",
+   "register": "",
+   "rv": "",
+   "status": "on"
+  },
+  {
+   "date": "2026-08-09",
+   "label": "4",
+   "title": "Round 4",
+   "track": "High Plains Raceway",
+   "details": "Full Course. Saturday LegionSBK endurance, 2-hour and 4-hour. Friday open lapping.",
+   "register": "",
+   "rv": "https://hpr-rvcarport.motorsportreg.com/events/rv-carports-for-legion-mra-aug-7-8-9-high-plains-raceway-carport-reservations-324478",
+   "status": "on"
+  },
+  {
+   "date": "2026-09-06",
+   "label": "5",
+   "title": "Round 5",
+   "track": "High Plains Raceway",
+   "details": "West Course. Saturday open lapping.",
+   "register": "",
+   "rv": "https://hpr-rvcarport.motorsportreg.com/events/rv-carports-for-legion-mra-sep-5-6-high-plains-raceway-carport-reservations-665630",
+   "status": "on"
+  }
+ ],
+ "archive": [
+  {
+   "group": "results",
+   "title": "Race results",
+   "note": "2014 to now, on SpeedHive",
+   "url": "https://speedhive.mylaps.com/Organizations/209571"
+  },
+  {
+   "group": "results",
+   "title": "Championship standings",
+   "note": "2021 to now, on SpeedHive",
+   "url": "https://speedhive.mylaps.com/Organizations/209571/Championships"
+  },
+  {
+   "group": "results",
+   "title": "Lap time archive",
+   "note": "2012 to 2019",
+   "url": "https://iestechnologies.com/mra/laptimes.php"
+  },
+  {
+   "group": "programs",
+   "title": "2020",
+   "note": "",
+   "url": "https://drive.google.com/file/d/1B2j74LllCvO1t-NS_Q_woPWfFKQ_H978/view"
+  },
+  {
+   "group": "programs",
+   "title": "2019",
+   "note": "",
+   "url": "/wp-content/uploads/2109-MRA-Program-Web.pdf"
+  },
+  {
+   "group": "programs",
+   "title": "2018",
+   "note": "",
+   "url": "/wp-content/uploads/2018-MRA-Program-Web-Lnk.pdf"
+  },
+  {
+   "group": "programs",
+   "title": "2017",
+   "note": "",
+   "url": "/wp-content/uploads/2017-MRA-Program-Web.pdf"
+  },
+  {
+   "group": "programs",
+   "title": "2016",
+   "note": "",
+   "url": "/wp-content/uploads/2016-MRA-Program-Web.pdf"
+  },
+  {
+   "group": "programs",
+   "title": "2015",
+   "note": "",
+   "url": "/wp-content/uploads/15MRAProgram_OL.pdf"
+  },
+  {
+   "group": "rulebooks",
+   "title": "2021",
+   "note": "",
+   "url": "/wp-content/uploads/2021-MRA-Rulebook-noTOCpublish3.31.pdf"
+  },
+  {
+   "group": "rulebooks",
+   "title": "2020",
+   "note": "",
+   "url": "/wp-content/uploads/2020-MRA-Rulebook.pdf"
+  },
+  {
+   "group": "rulebooks",
+   "title": "2019",
+   "note": "",
+   "url": "/wp-content/uploads/2019-MRA-Rulebook-Final.pdf"
+  },
+  {
+   "group": "rulebooks",
+   "title": "2018",
+   "note": "",
+   "url": "/wp-content/uploads/2018-MRA-Rulebook-Web.pdf"
+  },
+  {
+   "group": "rulebooks",
+   "title": "2017",
+   "note": "",
+   "url": "/wp-content/uploads/2017-MRA-Rulebook-Web.pdf"
+  }
+ ],
+ "board": [
+  {
+   "id": "president",
+   "find": "Bob-1.jpg",
+   "group": "officers",
+   "role": "President and CEO",
+   "name": "Bob Hasenhundl",
+   "handles": "Season schedule, Track contracts, Insurance policies, Forum access, Website",
+   "email": "president.mra1@gmail.com",
+   "phone": "",
+   "image": 0
+  },
+  {
+   "id": "vicepresident",
+   "find": "Tim-2.jpg",
+   "group": "officers",
+   "role": "Vice President",
+   "name": "Tim Ellis",
+   "handles": "Membership and licenses, Contingency, MotorsportReg",
+   "email": "vicepres.mra@gmail.com",
+   "phone": "",
+   "image": 0
+  },
+  {
+   "id": "secretary",
+   "find": "Ashley.jpg",
+   "group": "officers",
+   "role": "Secretary",
+   "name": "Ashley Edwards",
+   "handles": "Novice hours, Starting grids, Race results, Championship points, Meeting minutes, Photographer passes",
+   "email": "thesecretary.mra@gmail.com",
+   "phone": "",
+   "image": 0
+  },
+  {
+   "id": "treasurer",
+   "find": "",
+   "group": "officers",
+   "role": "Treasurer",
+   "name": "Kayla May-Ellis",
+   "handles": "Payments, Refunds, Credits, PayPal, Safety Fund donations",
+   "email": "money.mra@gmail.com",
+   "phone": "",
+   "image": 0
+  },
+  {
+   "id": "racedirector",
+   "find": "Mike.jpg",
+   "group": "officers",
+   "role": "Race Director",
+   "name": "Mike Henk",
+   "handles": "Flags, Corner working, Safety crew, Race day procedures",
+   "email": "racedirector.mra@gmail.com",
+   "phone": "303-523-1330",
+   "image": 0
+  },
+  {
+   "id": "vprulesandtech",
+   "find": "Steven.jpg",
+   "group": "officers",
+   "role": "VP of Rules and Tech",
+   "name": "Steven Racz",
+   "handles": "Tech inspection, Protests, Rulebook",
+   "email": "vprulestech.mra@gmail.com",
+   "phone": "720-319-9301",
+   "image": 0
+  },
+  {
+   "id": "newriderdirector",
+   "find": "Orkun.jpg",
+   "group": "officers",
+   "role": "New Rider Director",
+   "name": "Orkun Krand",
+   "handles": "Race school, New racers, Novice and expert eligibility, Instruction and evaluations",
+   "email": "newriderdirector.mra@gmail.com",
+   "phone": "618-434-0395",
+   "image": 0
+  },
+  {
+   "id": "press",
+   "find": "Chandler.png",
+   "group": "riderreps",
+   "role": "Press and Communication",
+   "name": "Chandler Dahl",
+   "handles": "Press releases, Race day PA system",
+   "email": "pressandcommunications.mra@gmail.com",
+   "phone": "605-366-6693",
+   "image": 0
+  },
+  {
+   "id": "rulebook",
+   "find": "Sal.jpeg",
+   "group": "riderreps",
+   "role": "Rulebook",
+   "name": "Sal Rizzo",
+   "handles": "Rulebook, Rule change proposals",
+   "email": "rulebook.mra@gmail.com",
+   "phone": "707-695-3613",
+   "image": 0
+  },
+  {
+   "id": "events",
+   "find": "Joshua.jpg",
+   "group": "riderreps",
+   "role": "Public Relations and Events",
+   "name": "Joshua Radcliffe",
+   "handles": "Public relations, Events, Social media, Marketing materials",
+   "email": "publicrelations.mra@gmail.com",
+   "phone": "404-509-1611",
+   "image": 0
+  },
+  {
+   "id": "sponsorship",
+   "find": "Mika.jpg",
+   "group": "riderreps",
+   "role": "Sponsorship and Trophies",
+   "name": "Mika Davies",
+   "handles": "Class sponsorships, Trophies, Banquet awards",
+   "email": "sponsorsandtrophies.mra@gmail.com",
+   "phone": "619-937-8282",
+   "image": 0
+  }
+ ],
+ "sponsors": [
+  {
+   "find": "Aces-Logo-w-Slogan-Reverse.png",
+   "level": "presenting",
+   "cls": "",
+   "name": "Aces Motorcycles",
+   "url": "https://www.acesmotorcycles.com/",
+   "image": 0
+  },
+  {
+   "find": "FAY-MYERS-COLORED-C-WHITE-LETTERS.png",
+   "level": "premier",
+   "cls": "Race of the Rockies Open",
+   "name": "Fay Myers Motorcycle World",
+   "url": "https://faymyers.com",
+   "image": 0
+  },
+  {
+   "find": "APEX-AG-1.png",
+   "level": "premier",
+   "cls": "Race of the Rockies Middleweight",
+   "name": "Apex Auto Glass",
+   "url": "http://www.myapexautoglass.com/",
+   "image": 0
+  },
+  {
+   "find": "Rider-Justice-Light.png",
+   "level": "featured",
+   "cls": "Amateur Open",
+   "name": "Rider Justice",
+   "url": "https://riderjustice.com/",
+   "image": 0
+  },
+  {
+   "find": "sun_logo_1.svg",
+   "level": "featured",
+   "cls": "Middleweight 2X",
+   "name": "Sun Powersports",
+   "url": "https://www.sunpowersports.com/",
+   "image": 0
+  },
+  {
+   "find": "",
+   "level": "featured",
+   "cls": "Open 2X",
+   "name": "",
+   "url": "",
+   "image": 0
+  },
+  {
+   "find": "64-Deg-Racing.png",
+   "level": "featured",
+   "cls": "Clubman",
+   "name": "64 Degree Racing",
+   "url": "https://64degreeracing.com/",
+   "image": 0
+  },
+  {
+   "find": "ride-on-logo-light.png",
+   "level": "featured",
+   "cls": "Race School",
+   "name": "Ride On Training",
+   "url": "https://rideontraining.com/",
+   "image": 0
+  },
+  {
+   "find": "Corey-Jackson-Video-Reverse-Wordmark-Logo.png",
+   "level": "featured",
+   "cls": "Media team",
+   "name": "Corey Jackson Video",
+   "url": "https://coreyjacksonvideo.com/",
+   "image": 0
+  },
+  {
+   "find": "Dawn-Industries-Logo-Reverse.png",
+   "level": "sprint",
+   "cls": "350 Supersport",
+   "name": "Dawn Industries",
+   "url": "https://dawnindustries.com/",
+   "image": 0
+  },
+  {
+   "find": "",
+   "level": "sprint",
+   "cls": "500 Supersport",
+   "name": "",
+   "url": "",
+   "image": 0
+  },
+  {
+   "find": "ANTELCO-Logo.png",
+   "level": "sprint",
+   "cls": "350 Superbike",
+   "name": "Antelco",
+   "url": "https://antelco.com/us/",
+   "image": 0
+  },
+  {
+   "find": "Venyx-Logo.jpg",
+   "level": "sprint",
+   "cls": "Amateur Middleweight",
+   "name": "Venyx Law",
+   "url": "https://www.venyxlaw.com/",
+   "image": 0
+  },
+  {
+   "find": "Woodys-2.png",
+   "level": "sprint",
+   "cls": "Formula 40 Open",
+   "name": "Woody’s Wheel Works",
+   "url": "https://woodyswheelworks.com/",
+   "image": 0
+  },
+  {
+   "find": "The-Radon-Guy-white.png",
+   "level": "sprint",
+   "cls": "Formula 40 Middleweight",
+   "name": "The Radon Guy",
+   "url": "https://www.theradonguyco.com/",
+   "image": 0
+  },
+  {
+   "find": "",
+   "level": "sprint",
+   "cls": "Lightweight Grand Prix",
+   "name": "BSB Services",
+   "url": "",
+   "image": 0
+  },
+  {
+   "find": "",
+   "level": "sprint",
+   "cls": "Middleweight Superbike",
+   "name": "Anonymous",
+   "url": "",
+   "image": 0
+  },
+  {
+   "find": "IES-2.png",
+   "level": "sprint",
+   "cls": "Middleweight Supersport",
+   "name": "IES Technologies",
+   "url": "https://iestechnologies.com/",
+   "image": 0
+  },
+  {
+   "find": "locotire-white.jpg",
+   "level": "sprint",
+   "cls": "Novice Open",
+   "name": "LocoTire",
+   "url": "https://www.locotire.com/",
+   "image": 0
+  },
+  {
+   "find": "Shauers-Services-Logo-Light.png",
+   "level": "sprint",
+   "cls": "Novice Middleweight",
+   "name": "Shauers Services",
+   "url": "https://www.instagram.com/shauersservices/",
+   "image": 0
+  },
+  {
+   "find": "RPM-with-outline.png",
+   "level": "sprint",
+   "cls": "Open Superbike",
+   "name": "RPM",
+   "url": "",
+   "image": 0
+  },
+  {
+   "find": "",
+   "level": "sprint",
+   "cls": "Open Supersport",
+   "name": "",
+   "url": "",
+   "image": 0
+  },
+  {
+   "find": "",
+   "level": "sprint",
+   "cls": "Supermoto",
+   "name": "",
+   "url": "",
+   "image": 0
+  },
+  {
+   "find": "Performance-2.png",
+   "level": "sprint",
+   "cls": "Heavyweight Superbike",
+   "name": "Performance Cycle",
+   "url": "https://performancecycle.com/",
+   "image": 0
+  },
+  {
+   "find": "Vickery-Logo-horiz-wht-outline-2024.png",
+   "level": "sprint",
+   "cls": "Super Twins Middleweight",
+   "name": "Vickery Motorsports",
+   "url": "https://vickerymotorsports.com/",
+   "image": 0
+  },
+  {
+   "find": "",
+   "level": "sprint",
+   "cls": "Thunderbike",
+   "name": "",
+   "url": "",
+   "image": 0
+  },
+  {
+   "find": "Vikingbags_logo_16_Version.jpg",
+   "level": "partner",
+   "cls": "",
+   "name": "Viking Bags",
+   "url": "https://www.vikingbags.com/",
+   "image": 0
+  }
+ ],
+ "membership": [
+  {
+   "group": "start",
+   "title": "New to racing",
+   "price": "",
+   "text": "The New Racers’ School is the fastest way to a race license before the season starts.",
+   "button": "About the school",
+   "url": "/racers/new-racers-school/"
+  },
+  {
+   "group": "start",
+   "title": "Try it on a Saturday",
+   "price": "",
+   "text": "Legion Moto runs a New Racer Orientation on the Saturdays before select rounds. Check the [schedule](/schedule/) for rounds Legion Moto supports.",
+   "button": "Legion Moto Trackdays",
+   "url": "https://www.legionmototrackdays.com/"
+  },
+  {
+   "group": "start",
+   "title": "Already licensed elsewhere",
+   "price": "",
+   "text": "We welcome racers from other clubs across the nation, and have reciprocity agreements and competitive pricing.",
+   "button": "See license options",
+   "url": "/membership/license-membership-info/"
+  },
+  {
+   "group": "fees",
+   "title": "First race",
+   "price": "$199",
+   "text": "",
+   "button": "",
+   "url": ""
+  },
+  {
+   "group": "fees",
+   "title": "Second race",
+   "price": "$99",
+   "text": "",
+   "button": "",
+   "url": ""
+  },
+  {
+   "group": "fees",
+   "title": "Third race",
+   "price": "$79",
+   "text": "",
+   "button": "",
+   "url": ""
+  },
+  {
+   "group": "fees",
+   "title": "Every race after that",
+   "price": "Free",
+   "text": "Entry fees are capped at $377 for the event. Any surcharges are extra.",
+   "button": "",
+   "url": ""
+  },
+  {
+   "group": "types",
+   "title": "Competition License",
+   "price": "$249",
+   "text": "- Required to race in MRA events\n- Gate entry to all MRA race events\n- Access to certain spectator-restricted areas, such as the HPR hot pit lane, hot pit wall and race surface\n- Voting rights for MRA Board positions",
+   "button": "",
+   "url": ""
+  },
+  {
+   "group": "types",
+   "title": "Associate Membership",
+   "price": "$75",
+   "text": "- Gate entry to all MRA race events\n- Access to certain spectator-restricted areas, such as the HPR hot pit lane and hot pit wall\n- Voting rights for MRA Board positions",
+   "button": "",
+   "url": ""
+  },
+  {
+   "group": "types",
+   "title": "Pit Crew Pass",
+   "price": "$55, or 2 for $85",
+   "text": "- Gate entry to all MRA race events\n- Required for non-licensed members to enter certain spectator-restricted areas, such as the HPR hot pit lane and hot pit wall\n- You must be at least 16 years old to enter the hot pit area\nThe pass carries the name of a licensed MRA racer, or their parent or guardian if the racer is a minor. That racer is responsible for the crew member’s actions during any event where the pass is held.",
+   "button": "",
+   "url": ""
+  },
+  {
+   "group": "qualify",
+   "title": "New racers",
+   "price": "",
+   "text": "Within the last 12 months, you must have completed at least one of these:\n- The MRA New Racers’ School\n- A recognized race school, meaning one from an organization listed in rulebook section 9.11",
+   "button": "Read the rulebook",
+   "url": "/racers/classes-rules/"
+  },
+  {
+   "group": "qualify",
+   "title": "Novice and amateur racers",
+   "price": "",
+   "text": "You need proof that you competed in a race event within the last 12 months. Without it, you will need to take the MRA New Racers’ School.",
+   "button": "",
+   "url": ""
+  },
+  {
+   "group": "qualify",
+   "title": "Expert racers",
+   "price": "",
+   "text": "You need proof that you competed in a race event within the last 36 months. Without it, you will need to take the MRA New Racers’ School.",
+   "button": "",
+   "url": ""
+  },
+  {
+   "group": "steps",
+   "title": "Join or renew AMA",
+   "price": "",
+   "text": "The MRA is an AMA sanctioned club, so every racer needs a valid AMA membership.",
+   "button": "Join or renew AMA",
+   "url": "https://fs4.formsite.com/AMARacing/4jkjxulc77/fill?id84=MOROAS"
+  },
+  {
+   "group": "steps",
+   "title": "Log in to MotorsportReg",
+   "price": "",
+   "text": "Use your existing account, or [sign up for one](https://mra.motorsportreg.com/index.cfm/event/register.start).",
+   "button": "Log in",
+   "url": "https://mra.motorsportreg.com/login"
+  },
+  {
+   "group": "steps",
+   "title": "Choose “Membership & Licensing”",
+   "price": "",
+   "text": "Find it in the list of MRA events, then follow the instructions there, including payment. It is only available from January until October.",
+   "button": "See MRA events",
+   "url": "https://mra.motorsportreg.com/"
+  },
+  {
+   "group": "steps",
+   "title": "Finish your account",
+   "price": "",
+   "text": "In My Account:\n- Add a profile photo. We want to see you!\n- Put your bike in the garage and add your transponder number\n- Enter or update your medical information, including your health insurance contact",
+   "button": "",
+   "url": ""
+  }
+ ]
+}
